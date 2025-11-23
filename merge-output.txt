@@ -1,0 +1,4 @@
+ErrorObject { code: ServerError(-32002), message: "Error checking transaction input objects: Mutable object 0xfa4401ce719e4267649e126885404ae709d6b3d3fe1cf3fbd86f0986b39afaf1 cannot appear more than one in one transaction", data: None }
+
+Caused by:
+    ErrorObject { code: ServerError(-32002), message: "Error checking transaction input objects: Mutable object 0xfa4401ce719e4267649e126885404ae709d6b3d3fe1cf3fbd86f0986b39afaf1 cannot appear more than one in one transaction", data: None }

@@ -1,0 +1,14 @@
+[Note]: Dependency sources are no longer verified automatically during publication and upgrade. You can pass the `--verify-deps` option if you would like to verify them as part of publication or upgrade.
+INCLUDING DEPENDENCY Bridge
+INCLUDING DEPENDENCY SuiSystem
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY MoveStdlib
+BUILDING counter
+[0m[1m[38;5;11mwarning[W01004][0m[1m: invalid documentation comment[0m
+   [0m[34m┌─[0m /home/apreda/sui_projects/bootcamp/counter/sources/Counter.move:47:5
+   [0m[34m│[0m
+[0m[34m47[0m [0m[34m│[0m     [0m[33m/// Increment the provided counter. The caller must have mutable access to the object.[0m
+   [0m[34m│[0m     [0m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [0m[33mDocumentation comment cannot be matched to a language item[0m
+
+Skipping dependency verification
+Cannot find gas coin for signer address 0x67e91f4a93ff58c4acb37b6da5dd53b85c21a2b60b9df6ea18a1cbc59e238799 with amount sufficient for the required gas budget 1900000000. If you are using the pay or transfer commands, you can use pay-sui or transfer-sui commands instead, which will use the only object as gas payment.

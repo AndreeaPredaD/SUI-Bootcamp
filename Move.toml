@@ -1,0 +1,7 @@
+[package]
+name = "counter"
+version = "0.1.0"
+
+[addresses]
+# Map the local name `sui` to the framework address. Update this if your Sui stdlib address differs.
+sui = "0x2"

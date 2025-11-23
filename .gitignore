@@ -1,0 +1,11 @@
+/.apt
+/.venv
+*.pyc
+move_build/
+build/
+/.move
+/.sui
+build/
+.env
+*.db
+*.lock
